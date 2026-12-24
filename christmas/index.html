@@ -4,15 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#02091a">
-<title>星落雪夜 · 星河之心 · Merry Christmas</title>
+<title>致王玲玲 · 圣诞快乐</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#010412;color:#ffe2ad;overflow:hidden;user-select:none;touch-action:none;cursor:none}
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 main{position:fixed;inset:0;overflow:hidden;isolation:isolate}
-#letter{position:absolute;text-align:center;pointer-events:none;opacity:0;filter:drop-shadow(0 1px 8px #fe8a333b)}
-#letter svg{display:block;width:100%;overflow:visible}
-#letter p{margin:3% 0 0;padding-left:.32em;font:400 var(--size)/1.5 "STSong","Songti SC","SimSun",serif;letter-spacing:.32em;color:#ffe6bc;white-space:nowrap;text-shadow:0 0 10px #ffa15a66}
+#letter{position:absolute;text-align:center;pointer-events:none;opacity:0;color:#ffe5b3;font-size:var(--size);white-space:nowrap;filter:drop-shadow(0 2px 5px #02081dd9)}
+#letter h1,#letter p{margin:0;font-weight:400;opacity:0}
+#letter h1{font-family:"STXingkai","华文行楷","Kaiti SC","STKaiti","KaiTi",serif;font-size:3.56em;line-height:1.22;letter-spacing:.105em;padding-left:.105em;color:#ffdc8e;text-shadow:0 0 .16em #fda24c66}
+#letter h1 span{background:linear-gradient(162deg,#ffcb72 9%,#fff3c9 38%,#ffd482 58%,#fff1bc 83%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+#letter p{font-family:"STKaiti","Kaiti SC","KaiTi","STSong","Songti SC","SimSun",serif;letter-spacing:.12em;padding-left:.12em;font-size:1.92em;line-height:1.56;text-shadow:0 0 .25em #ffa15670}
+#letter svg{display:block;margin:.20em auto .52em;width:67%;height:auto;overflow:visible}
+#letter::before{content:"";position:absolute;inset:-12% -10%;background:radial-gradient(ellipse,#030b1f7a,transparent 70%);z-index:-1}
 nav{display:flex;gap:9px;position:absolute;bottom:max(20px,env(safe-area-inset-bottom));right:max(22px,env(safe-area-inset-right));transition:opacity .55s;opacity:0}
 nav.show,nav:has(:focus-visible){opacity:1}nav:not(.show):not(:has(:focus-visible)){pointer-events:none} @media (hover:hover){nav:hover{opacity:1}}
 button{display:grid;place-items:center;color:#ffe6bf;width:39px;height:39px;border:1px solid #ffe3b351;background:#06132883;border-radius:50%;cursor:pointer;transition:.2s;backdrop-filter:blur(8px);padding:0}
@@ -34,48 +38,18 @@ main:has(#listen:not([hidden])) nav{visibility:hidden}
 </style>
 </head>
 <body>
-<main aria-label="星落雪夜，一棵开满星光的圣诞树。轻点夜空放烟花。">
+<main aria-label="致王玲玲，一棵开满星光的圣诞树。轻点夜空放烟花。">
 <canvas id="sky"></canvas><canvas id="dream"></canvas><canvas id="tree"></canvas><canvas id="lights"></canvas>
-<section id="letter" aria-label="Merry Christmas">
-<svg viewBox="0 -41 600 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Merry Christmas">
-<defs>
-<linearGradient id="foil" x1="0" x2=".18" y1="0" y2="1">
-<stop stop-color="#efad54"/><stop offset=".25" stop-color="#ffedbb"/><stop offset=".5" stop-color="#fff3cd"/><stop offset=".76" stop-color="#f4b561"/><stop offset="1" stop-color="#fff0bb"/></linearGradient>
-<g id="r"><path d="M-8 -22Q-1 -31 3 -44L12 -46L11 -31C17 -41 24 -50 30 -45Q34 -41 29 -36Q25 -33 22 -38Q17 -40 11 -27L10 -2L0 1L2 -37Q-1 -28 -7 -21Z"/>
-<path d="M27 -41Q19 -15 40 -26" fill="none" stroke-width="1.7"/></g>
-<g id="s"><path d="M-9 -21Q3 -33 9 -46C14 -60 25 -51 13 -45C10 -35 32 -24 30 -12C29 -2 17 4 7 1C-5 -1 -5 -14 2 -14Q8 -14 6 -7Q4 -1 11 -1C27 -1 20 -19 15 -25Q9 -34 10 -42Q5 -32 -8 -20Z"/>
-<path d="M20 -2Q34 -6 44 -24" fill="none" stroke-width="1.7"/></g>
-<path id="spark" d="M0 -14Q1 -1 9 0Q1 1 0 14Q-1 1 -9 0Q-1 -1 0 -14"/>
-</defs>
-<g fill="url(#foil)" stroke="#ffdb91" stroke-width=".5" stroke-linejoin="round">
-<g transform="translate(300 -23)">
-<path fill="none" stroke-width=".9" d="M-98 0H-30L-17 -3L-12 0L-17 3L-30 0M98 0H30L17 -3L12 0L17 3L30 0"/>
-<use href="#spark"/><circle cx="-105" r="1.4"/><circle cx="105" r="1.4"/></g>
-<g transform="translate(124 150) rotate(-6) skewX(-24)">
-<path d="M-41 -75C-53 -110 -2 -130 26 -110C32 -106 33 -101 34 -95L65 -24L104 -109L116 -112C106 -57 104 -1 122 -17C107 10 91 1 94 -38L103 -100L58 2H56L19 -94C18 -12 -16 24 -45 5C-63 -8 -52 -32 -39 -28C-32 -26 -35 -16 -42 -17C-57 -18 -49 14 -22 4C8 -7 17 -66 16 -100C-4 -124 -47 -104 -41 -75Z"/>
-<path d="M-41 -75C-35 -52 -4 -61 -1 -84M107 -106C138 -140 161 -119 145 -106Q130 -98 119 -104M-72 -51C-57 -72 -18 -44 9 -50" fill="none" stroke-width="1.8"/>
-<path fill-rule="evenodd" d="M129 -20C149 -20 163 -51 144 -46C117 -45 109 7 136 1Q151 -2 162 -24L160 -24C143 5 126 3 129 -20ZM129 -22C132 -38 141 -47 145 -43C151 -38 142 -24 129 -22Z"/>
-<use href="#r" x="165"/><use href="#r" x="205"/>
-<path d="M240 -22L246 -43L255 -46C250 15 265 -3 276 -28L278 -43L288 -46L286 -4C314 -22 325 -39 350 -34C371 -28 353 -8 346 -17C343 -20 347 -24 350 -24C340 -42 307 -15 286 -1C282 63 225 70 237 40C242 28 263 15 276 6L277 -24C258 20 237 3 246 -36L242 -21Z M276 9C219 47 240 62 259 44Q272 35 276 9Z" fill-rule="evenodd"/>
-</g>
-<g transform="translate(57 301) rotate(-6) skewX(-24)">
-<path d="M87 -85C89 -128 25 -119 6 -59C-13 6 62 30 82 -28C88 -45 72 -46 71 -33C70 -28 75 -25 79 -28C66 9 10 16 18 -45C25 -103 82 -129 84 -86C85 -57 55 -48 52 -67C44 -42 86 -46 87 -85Z"/>
-<path d="M-30 -65C-58 -94 10 -132 66 -97Q105 -73 123 -91M-41 -4Q4 -27 39 1C76 34 142 14 152 4" stroke-width="1.6" fill="none"/>
-<path fill-rule="evenodd" d="M78 -22L98 -55C104 -131 142 -127 125 -91L108 -61L103 -22C117 -57 138 -51 135 -32C128 -1 131 12 147 -23L149 -22C132 16 115 3 124 -25C132 -56 111 -43 103 -14L101 -1L91 1L97 -48L80 -21Z M109 -66C143 -124 115 -119 109 -66Z"/>
-<use href="#r" x="153"/>
-<path d="M187 -20L193 -43L203 -46C195 7 201 7 219 -24L221 -23C201 16 181 5 192 -34L189 -20Z"/>
-<use href="#spark" transform="translate(201 -61) skewX(24) scale(.64)"/><use href="#s" x="227"/>
-<path d="M263 -19L274 -77L284 -81C277 -49 255 34 294 -24L295 -22Q280 8 267 0Q260 -4 263 -19Z"/>
-<path d="M248 -54Q281 -59 317 -57Q263 -55 248 -51Z"/>
-<path d="M288 -22L295 -44L304 -46L302 -24C316 -57 333 -52 330 -25C345 -58 364 -49 359 -27C351 12 360 2 374 -23L376 -22C363 7 342 11 347 -16C357 -58 338 -44 329 -14L328 -2L318 1L320 -32C320 -58 300 -23 300 -9L299 -2L289 1L294 -35L290 -21Z"/>
-<path d="M405 -32C411 -65 369 -38 382 -8Q389 4 404 -27L407 -43L416 -46C407 14 418 -1 432 -24L434 -23C418 9 398 8 404 -21C388 13 367 4 371 -20C374 -44 398 -57 405 -39Z"/>
-<use href="#s" x="442"/>
-<path fill="none" stroke-width="1.7" d="M485 -23C506 -55 545 -31 513 -15C474 6 372 -11 345 22C330 44 386 45 416 29"/>
-</g>
-<use href="#spark" transform="translate(59 120) scale(.62)"/><use href="#spark" transform="translate(517 129) scale(.8)"/>
-</g>
+<section id="letter" aria-label="圣诞祝福">
+<h1><span>致王玲玲</span></h1>
+<svg viewBox="0 0 360 24" aria-hidden="true">
+<defs><linearGradient id="thread" gradientUnits="userSpaceOnUse" x1="0" x2="360"><stop stop-color="#efb472" stop-opacity="0"/><stop offset=".5" stop-color="#ffdc8d"/><stop offset="1" stop-color="#efb472" stop-opacity="0"/></linearGradient></defs>
+<path stroke="url(#thread)" d="M0 12H150M210 12H360" stroke-width="1.45"/>
+<g fill="#ffe5a7"><path d="M180 0Q181 11 191 12Q181 13 180 24Q179 13 169 12Q179 11 180 0M159 8L162 12L159 16L156 12ZM201 8L204 12L201 16L198 12Z"/></g>
 </svg>
-<p>愿岁岁平安 · 年年欢喜</p></section>
+<p>愿岁岁平安·年年欢喜</p>
+<p>圣诞快乐·心想事成</p>
+</section>
 <button id="listen" hidden><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4l12 8-12 8z"/></svg><span>轻触播放 · 开启音乐</span></button>
 <nav aria-label="动画控制">
 <button id="sound" aria-label="背景音乐" title="静音 (M)" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="on" d="M15.5 8.6a5 5 0 0 1 0 6.8M18.4 5.6a9 9 0 0 1 0 12.8"/><path class="off" d="m16 10 5 5m-5 0 5-5"/></svg></button>
@@ -659,12 +633,13 @@ function effects(t,yaw){
  if(n===0)burst(.914,.156,start+2.04,.125,cream)
  }
  fireworks(t);crown(t)
- if(t>19.8&&t<23.4){
- let v=smooth(19.8,23.25,t),x=(tall?.5:.244)*W+(1.22*v-.58)*letterWidth,y=parseFloat(letter.style.top)*D+(.362-.127*v)*letterWidth;
- gleam(c,x,y,.053*world,cream,sin(v*Math.PI),t*.38);
- halo(c,x,y,.053*world,.28*world,cream,.13*sin(Math.PI*v))
+ if(t>20.35&&t<22.15){
+ const v=smooth(20.35,22.15,t),x=(tall?.5:.244)*W+(v-.5)*.68*letterWidth,
+ y=parseFloat(letter.style.top)*D+.207*letterWidth;
+ gleam(c,x,y,.038*world,cream,sin(v*Math.PI),t*.38)
  }
 }
+const lines=Array.from(letter.children);
 const nav=document.querySelector('nav');let hideTimer;
 function controls(){
  nav.classList.add('show');document.body.style.cursor='auto';clearTimeout(hideTimer);
@@ -825,9 +800,16 @@ function frame(){
  if(t===lastDraw&&music.paused){requestAnimationFrame(frame);return}
  lastDraw=t;
  camera(t);
- let show=smooth(19.8,23.25,t);
- letter.style.top=((tall?max(.14*H,min(.19*H,(Y+focus*S-S*1.10)*.46)):.45*H)-letter.offsetHeight*D*.5+H*(1-show)*.018)/D+'px';
- letter.style.opacity=smooth(19.8,21.36,t);letter.style.maskImage=show===1?'none':'linear-gradient(100deg,#000 '+(141*show-39)+'%,transparent '+(141*show-2)+'%)';
+ const show=smooth(19.8,21.1,t);
+ const center=tall?max(.145*H,min(.184*H,(Y+focus*S-S*1.10)*.46)):.45*H;
+ letter.style.top=(center/D-letter.offsetHeight*.5)+'px';
+ letter.style.opacity=show;
+ const entries=[19.8,20.35,20.95,21.65];
+ lines.forEach((line,i)=>{
+  const k=smooth(entries[i],entries[i]+(i===1?1.8:1.18),t);
+  line.style.opacity=k;
+  line.style.transform=i===1?'scaleX('+k+')':'translateY('+(1-k)*.34+'em)'
+ });
  for(let c of [mist,pen]){c.clearRect(0,0,W,H);c.globalCompositeOperation='lighter'}
  renderTree(t,yaw);effects(t,yaw);requestAnimationFrame(frame)
 }
